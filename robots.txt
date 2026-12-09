@@ -1,4 +1,4 @@
-# robots.txt — rk-developpement.fr
+# robots.txt — riisalthkraa.github.io/RKDEVELOPPEMENT
 # RK Développement — 2026
 
 User-agent: *
@@ -20,4 +20,4 @@ User-agent: Google-Extended
 Allow: /
 
 # Sitemap
-Sitemap: https://rk-developpement.fr/sitemap.xml
+Sitemap: https://riisalthkraa.github.io/RKDEVELOPPEMENT/sitemap.xml
