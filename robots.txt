@@ -3,8 +3,7 @@
 
 User-agent: *
 Allow: /
-Disallow: /cgi-bin/
-Disallow: /tmp/
+Disallow: /docs/
 
 # Bots IA — autorisés
 User-agent: GPTBot
